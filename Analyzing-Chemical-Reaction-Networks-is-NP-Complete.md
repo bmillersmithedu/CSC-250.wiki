@@ -25,6 +25,8 @@ The main graph, **G (V, E)** is created like the one shown above. The set of ver
 
 _e = {{reacting molecules}, {produced molecules}}_  
 
+***
+
 ## What They Proved  
 
 The paper addresses proves that finding one of four major pathways through a reaction network is NP-complete. Given a reaction network with _n_ nodes:  
@@ -38,3 +40,28 @@ The paper addresses proves that finding one of four major pathways through a rea
 
 # Discussion  
 
+Overall, I think this is a really cool concept. Being a Chemistry major at Smith College I am fairly familiar with most forms of reactions, but I had never thought of arranging them in this way. Studying reactions from within chemistry itself generally takes a qualitative angle (for instance, how do I get from compound A to B?) as opposed to quantitatively (how can I maximize production so I only make product B?).  
+
+***
+
+## Difficulties with the Proof
+
+One part of the proof that still does not makes sense to me is the roll of [Flux Balance Analysis](https://en.wikipedia.org/wiki/Flux_balance_analysis#Simulations) in the proof. It is mentioned in the introduction and the terms _influx_ and _outflux_ are frequently used in the proof, but I don't quite understand whether this refers to mass, molecules, or energy.
+
+Another problem I had was understanding the proof for "there exists a pathway that maximizes flow from _exactly two_ molecules to the desired output is strongly NP-complete". This problem was described as having only one input, but the "bi-molecular reactions" referred to in the paper were not limited to only one type of molecule. I am not sure whether they are referring to reactions between one type of molecule, or one molecule from an input node Q and another from a corresponding non-input node Z (see pg 4-5 of [the proof](https://jsystchem.springeropen.com/track/pdf/10.1186/1759-2208-3-1) for reference).  
+
+***
+
+## Areas for Improvement  
+
+This proof is assuming perfect reactions in perfect conditions. Unfortunately, chemistry does usually follow ideal conditions. Chemical reactions are actually very particular, and if molecules never get around to colliding, the reaction will not happen. This paper does not take into account such impurities.  
+
+Also, these chemical reaction networks operate on the assumption that every possible product of a reaction is known and characterized. If this were the case, then chemists would not have numerous journals through which they share the new reactions and new molecules they discovered in lab. [Journals like this one](https://pubs.acs.org/journal/joceah).  
+
+***
+
+# Conclusion  
+
+Proving that finding optimal paths through chemical reaction networks is NP-complete means that they are very difficult to solve. Exact algorithms cannot be used to find these paths efficiently within such complicated networks, so a more generalized approach is necessary. This means that approximate algorithms will need to be developed on a case-by-case basis. 
+
+In conclusion, while 
