@@ -10,6 +10,8 @@ by: Jakob L Andersen, Christoph Flamm, Daniel Merkle and Peter F Stadler
 
 ## About Chemical Reaction Networks  
 
+
+
 Reaction networks are all of the possible chemical reactions that can occur between some given set of molecules. In this paper, this network is visualized as a [hyper graph](http://mathworld.wolfram.com/Hypergraph.html).  
 
-To make a hyper graph out of chemical reactions a graph, **G (V, E)** is created like the one shown above. The set of vertices V represents the set of molecules, and every edge in E is a union between the reactant vertices and product vertices.
+To make a hyper graph out of chemical reactions a graph, **G (V, E)** is created like the one shown above. The set of vertices **V** represents the set of molecules, and every edge in **E** is a union between the reactant vertices and product vertices, taking the form _e = {{reacting molecules}, {produced molecules}}_.
