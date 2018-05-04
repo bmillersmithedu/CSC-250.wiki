@@ -62,6 +62,14 @@ Also, these chemical reaction networks operate on the assumption that every poss
 
 # Conclusion  
 
-Proving that finding optimal paths through chemical reaction networks is NP-complete means that they are very difficult to solve. Exact algorithms cannot be used to find these paths efficiently within such complicated networks, so a more generalized approach is necessary. This means that approximate algorithms will need to be developed on a case-by-case basis. 
+Proving that finding optimal paths through chemical reaction networks is NP-complete means that they are very difficult problems to solve. Exact algorithms cannot be used to find these paths efficiently within such complicated networks, so a more generalized approach is necessary. This means that approximate algorithms will need to be developed on a case-by-case basis. 
 
-In conclusion, while 
+## What Does This Mean For Chemistry?  
+
+As the field of [Systems Chemistry](https://en.wikipedia.org/wiki/Systems_chemistry) grows, so does the need for  approximate-analysis techniques. It is important to analyze chemical reaction networks in order to minimize the number of experiments run in order to obtain the "best result possible", but this is a daunting task for the seemingly simplest networks currently. 
+
+### Learn More About This Area of Study!
+
+1. [Lecture series courtesy of Ohio State University](https://crnt.osu.edu/LecturesOnReactionNetworks)  
+2. [The math behind the models](https://reaction-networks.net/wiki/Mathematics_of_Reaction_Networks)  
+3. [Computing Polynomials](https://pubs.acs.org/doi/abs/10.1021/acssynbio.5b00163)
